@@ -11,6 +11,19 @@ Hands-on Fri → Sat → Sun checklist for the locked live stack. No Lexicon, no
 
 ---
 
+## Offline dice CLI (optional, no Ableton)
+
+From a checkout of `filisonic/music-midi-live` (or the local agent scaffold):
+
+```bash
+pip install -e ".[dev]"
+dice validate --csv library/manifest.csv
+dice demo --csv library/manifest.csv --profile club
+dice suggest --csv library/manifest.csv --profile club --key 8A --energy 6 --bpm 124 --list
+```
+
+Never suggests SAFE rows; `--mute` / AI MUTE blocks dice and commit.
+
 ## Goal for the weekend
 
 Prove:
