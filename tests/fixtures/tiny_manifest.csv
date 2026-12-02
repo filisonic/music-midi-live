@@ -1,0 +1,17 @@
+id,path,source,bpm,key,energy,tags,scenarios,role,stem_group,scene_slot
+t-safe-1,own/clips/a.wav,own,120,1A,3,x,club,safe,full,safe-1
+t-safe-2,own/clips/b.wav,own,120,1A,3,x,club,safe,full,safe-2
+t-safe-3,own/clips/c.wav,own,120,1A,3,x,club,safe,full,safe-3
+t-safe-4,own/clips/d.wav,own,120,1A,3,x,club,safe,full,safe-4
+t-safe-5,own/clips/e.wav,own,120,1A,3,x,club,safe,full,safe-5
+t-safe-6,own/clips/f.wav,own,120,1A,3,x,club,safe,full,safe-6
+t-safe-7,own/clips/g.wav,own,120,1A,3,x,club,safe,full,safe-7
+t-safe-8,own/clips/h.wav,own,120,1A,3,x,club,safe,full,safe-8
+t-pal-1,own/clips/i.wav,own,120,1A,4,x,club,palette,full,pal-1
+t-pal-2,own/clips/j.wav,own,122,2A,5,x,club,palette,full,pal-2
+t-pal-3,own/clips/k.wav,own,118,1A,3,x,club,palette,full,pal-3
+t-pal-4,own/clips/l.wav,own,120,1B,4,x,club,palette,full,pal-4
+t-pal-5,own/clips/m.wav,own,120,12A,4,x,club,palette,full,pal-5
+t-pal-6,own/clips/n.wav,own,121,1A,6,x,club,palette,full,pal-6
+t-pal-7,own/clips/o.wav,own,120,1A,2,x,club,palette,full,pal-7
+t-pal-8,own/clips/p.wav,own,120,1A,4,x,club,palette,full,pal-8
