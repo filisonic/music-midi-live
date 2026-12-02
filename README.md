@@ -1,6 +1,3 @@
-<<<<<<< HEAD
-# music-midi-live
-=======
 # music-midi-live
 
 Live performance stack for Ableton Live + Max for Live + TouchDesigner + Synido TempoPAD C16.
@@ -14,8 +11,7 @@ MVP weekend pack + hardened **dice CLI** (offline, no cloud LLM). Ableton/Max de
 ## Quick start (no Ableton)
 
 ```bash
-python3 -m venv .venv && source .venv/bin/activate
-pip install -e ".[dev]"
+python3 -m pip install -e ".[dev]"
 dice suggest --csv library/manifest.csv --profile club --key 8A --energy 6 --bpm 124
 dice demo --csv library/manifest.csv --profile club
 pytest -q
@@ -43,4 +39,3 @@ pytest -q
 
 - One machine · USB C16 · SAFE always reachable · AI MUTE kills dice/commit
 - No Lexicon required for MVP · no cloud LLM on stage
->>>>>>> main
