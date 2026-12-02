@@ -44,3 +44,7 @@ Prefer reading Live scene index via TDAbleton and mapping scenes 1–8 to subtle
 ## Save
 
 Save as `~/Music/LiveShow/TD/ShowVisuals.toe` and open it in the show-open card after Ableton.
+
+## Checklist
+
+Use `docs/td-look-checklist.md` before show.
