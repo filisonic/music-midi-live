@@ -6,6 +6,7 @@ Hands-on Fri → Sat → Sun checklist for the locked live stack. No Lexicon, no
 | --- | --- |
 | This guide | Step-by-step |
 | [synido-c16-map.md](./synido-c16-map.md) | Pad-accurate C16 map |
+| [ableton-set-recipe.md](./ableton-set-recipe.md) | Ableton Session template recipe |
 | [project-context.md](./project-context.md) | Locked decisions |
 | [../internal/mvp/](../internal/mvp/) | Copyable starters (CSV, profiles, M4L recipe, TD notes) |
 
